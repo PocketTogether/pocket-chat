@@ -11,6 +11,7 @@ import {
   LayoutSimple,
   LivePage,
   LoginPage,
+  PlaylistPage,
   SearchPage,
   UserInfoPage,
   UserListPage,
@@ -80,6 +81,10 @@ const router = createRouter({
         {
           ...routerDict.LivePage,
           component: LivePage,
+        },
+        {
+          ...routerDict.PlaylistPage,
+          component: PlaylistPage,
         },
       ],
     },

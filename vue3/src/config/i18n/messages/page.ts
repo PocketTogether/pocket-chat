@@ -132,4 +132,12 @@ export const i18nMessagesPagePart = {
     'ko-KR': () => '라이브' as const,
     'ru-RU': () => 'Активность' as const,
   },
+  pagePlaylist: {
+    'en-US': () => 'Playlists' as const,
+    'zh-CN': () => '播放列表' as const,
+    'zh-TW': () => '播放列表' as const,
+    'ja-JP': () => 'プレイリスト' as const,
+    'ko-KR': () => '재생 목록' as const,
+    'ru-RU': () => 'Плейлисты' as const,
+  },
 } as const satisfies I18nMessagesSatisfiesType

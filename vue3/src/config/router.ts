@@ -77,4 +77,8 @@ export const routerDict = {
     path: '/live',
     name: 'LivePage',
   },
+  PlaylistPage: {
+    path: '/playlist',
+    name: 'PlaylistPage',
+  },
 } as const satisfies Record<string, RouterItem>

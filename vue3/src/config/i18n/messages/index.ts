@@ -8,6 +8,7 @@ import { i18nMessagesLoginPart } from './login'
 import { i18nMessagesNotificationPart } from './notification'
 import { i18nMessagesPagePart } from './page'
 import { i18nMessagesPermissionPart } from './permission'
+import { i18nMessagesPlaylistPart } from './playlist'
 import { i18nMessagesRegisterPart } from './register'
 import { i18nMessagesRoomPart } from './room'
 import { i18nMessagesSearchPart } from './search'
@@ -62,6 +63,8 @@ export const i18nMessages = {
   ...i18nMessagesSearchPart,
   // 用户实时状态相关部分
   ...i18nMessagesUsersStatusPart,
+  // 播放列表相关部分
+  ...i18nMessagesPlaylistPart,
 } as const satisfies I18nMessagesSatisfiesType
 
 // 通过类型体操，获取i18nMessages键的类型
